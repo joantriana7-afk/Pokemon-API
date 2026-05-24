@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex Interactiva</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="badge">PokéAPI Explorer</p>
+      <h1>Busca tu Pokémon favorito</h1>
+      <p class="hero-text">
+        Encuentra información básica, mira sus estadísticas y guarda tus favoritos.
+      </p>
+    </section>
+
+    <section class="search-panel">
+      <div class="search-box">
+        <input
+          type="text"
+          id="pokemonInput"
+          placeholder="Ej: pikachu, charizard, bulbasaur..."
+          autocomplete="off"
+        />
+        <button id="searchBtn" class="btn btn-primary">Buscar</button>
+      </div>
+
+      <div class="actions">
+        <button id="favoriteBtn" class="btn btn-secondary">Guardar en favoritos</button>
+        <button id="toggleFavoritesBtn" class="btn btn-outline">Ver favoritos</button>
+        <button id="deleteFavoritesBtn" class="btn btn-danger">Eliminar favoritos</button>
+      </div>
+    </section>
+
+    <section id="estado" class="estado"></section>
+
+    <section id="resultado" class="resultado vacio">
+      <p>Busca un Pokémon para ver su información.</p>
+    </section>
+
+    <section class="favorites-section oculto" id="favoritesSection">
+      <div class="section-title">
+        <h2>Favoritos</h2>
+        <p>Tus Pokémon guardados localmente</p>
+      </div>
+      <div id="favoritos" class="favorites-grid"></div>
+    </section>
+  </main>
+
+  <script type="module" src="script/main.js"></script>
+</body>
+</html>
